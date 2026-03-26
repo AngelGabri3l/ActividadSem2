@@ -1,0 +1,146 @@
+/* Estilos Generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    height: 60px;
+    width: auto;
+}
+
+.titles h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #002e5f; /* Azul USIL */
+}
+
+.titles h2 {
+    margin: 5px 0 0;
+    font-size: 1rem;
+    color: #666;
+    font-weight: normal;
+}
+
+.banner {
+    background-color: #002e5f;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+
+/* Contenedor Principal del Dashboard */
+.dashboard-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr; /* Gráficos más pequeños, tabla más grande */
+    gap: 20px;
+    padding: 20px;
+    flex: 1;
+}
+
+/* Sección de Gráficos */
+.charts-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.chart-wrapper {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.chart-wrapper h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    color: #002e5f;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 8px;
+}
+
+/* Sección de la Tabla */
+.table-section {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.table-section h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    color: #002e5f;
+}
+
+.table-wrapper {
+    overflow-x: auto; /* Scroll horizontal si la tabla es muy ancha */
+    flex: 1;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+th, td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #f8f9fa;
+    color: #002e5f;
+    font-weight: 600;
+    position: sticky; /* Cabecera fija al hacer scroll */
+    top: 0;
+}
+
+tr:hover {
+    background-color: #f1f3f5;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 0.8rem;
+    color: #777;
+    background-color: #fff;
+    border-top: 1px solid #ddd;
+}
+
+/* Responsive (para celulares) */
+@media (max-width: 900px) {
+    .dashboard-container {
+        grid-template-columns: 1fr; /* Una sola columna en pantallas pequeñas */
+    }
+}

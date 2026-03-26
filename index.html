@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partidos entre Equipos Nacionales desde 1972 a 2017(ANGEL CHAVEZ)</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <main class="dashboard-container">
+        <section class="charts-section">
+            <div class="chart-wrapper">
+                <h3>Goles Totales por Equipo</h3>
+                <canvas id="graficoGoles"></canvas>
+            </div>
+            <div class="chart-wrapper">
+                <h3>Victorias Local vs. Visitante vs. Empate</h3>
+                <canvas id="graficoVictorias"></canvas>
+            </div>
+        </section>
+
+        <section class="table-section">
+            <h3>Tabla de Resultados Completa</h3>
+            <div class="table-wrapper">
+                <table border="1" id="tabla-datos">
+                    <thead id="encabezado-tabla">
+                        </thead>
+                    <tbody id="cuerpo-tabla">
+                        </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
